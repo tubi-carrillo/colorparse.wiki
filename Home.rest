@@ -11,3 +11,6 @@ Table of Contents
 #################
 
 - `Getting Started <https://github.com/tubi-carrillo/colorparse/wiki/Getting-Started>`_
+- `Module Content <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content>`_
+- `Terminal Usage <https://github.com/tubi-carrillo/colorparse/wiki/Terminal-Usage>`_
+- `Further Reading <https://github.com/tubi-carrillo/colorparse/wiki/Further-Reading>`_
