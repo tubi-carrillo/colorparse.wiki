@@ -93,9 +93,9 @@ Custom Colors
 
 Be aware, to use the custom colors: ``;=`` for RGB and ``;#`` for HEX, means that `your terminal supports true color <https://gist.github.com/XVilka/8346728#terminals--true-color>`_.
 
-Both of these codes won't show or work, unless the method ``true_color`` was given the value ``True`` (if you are importing the module) or by using the ``-t`` or ``--true-color`` flags in the terminal. See `the module content <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content` and `the terminal options <https://github.com/tubi-carrillo/colorparse/wiki/Terminal-Usage#options>` for more information on these.
+Both of these codes won't show or work, unless the method ``true_color`` was given the value ``True`` (if you are importing the module) or by using the ``-t`` or ``--true-color`` flags in the terminal. See `the module content <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content` and `the terminal options <https://github.com/tubi-carrillo/colorparse/wiki/Terminal-Usage#options>`_ for more information on these.
 
-\* *It's important to note, that because background colors do not allow RGB values, the codes ``:=`` and ``:#`` don't exist.* *
+\* It's important to note, that because background colors do not allow RGB values, the codes ``:=`` and ``:#`` don't exist. \*
 
 - For RGB, you need to give it **at most** the three values corresponding to red, green and blue, which go from 0 to 255 each one (values that are 0 can be ommited). All of the following examples work::
 
