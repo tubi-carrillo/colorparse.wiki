@@ -17,9 +17,9 @@ A ``color code`` consists mainly of two parts. The first is the ``type``, which 
 
 As an example, we will use (a lot) the foreground color red. This color is represented with: ``;r``, where the ``;`` (semicolon) is the foreground type, and the letter ``r`` is the value for the color red. Then, using the string "``;r`` hello" will return "hello" in red.
 
-We can use background colors as well, with a ``:`` (colon) instead of the foreground type ``;``. That way, "``:r`` hello" would return "hello" with its background in red.
+We can use background colors as well, with a ``:`` (colon) instead of the foreground type ``;``. That way, "``:r`` hello" would return "hello" with its background in red. 
 
-.. tip:: To see the all the available codes, go to the :ref:`list-of-color-codes` section below.
+To see the all the available codes, go to the `List of Color Codes <https://github.com/tubi-carrillo/colorparse/wiki/Getting-Started#list-of-color-codes>`_ section below.
 
 Closing
 -------
@@ -53,7 +53,7 @@ Closing can be done with three items (characters, really). Using normal brackets
 	[  ]red box        # using / inside, won't make the brackets be absorbed
 
 
-.. important:: A colored version of these examples can be seen at: :ref:`examples` below.
+\* A colored version of these examples can be seen at the `examples <https://github.com/tubi-carrillo/colorparse/wiki/Getting-Started#examples>`_ below. \*
 
 
 Finishing
@@ -77,7 +77,7 @@ The second way is by resetting the colors, which is done by using ``;:`` or ``:;
 	$ colorparse ";r:b/only stop ;;/the red color"
 	only stop the red color               # "the red color" has blue background
 
-.. important:: A colored version of these examples can be seen at :ref:`examples` below.
+\* A colored version of these examples can be seen at the `examples <https://github.com/tubi-carrillo/colorparse/wiki/Getting-Started#examples>`_ below. \*
 
 
 Escaping
@@ -91,11 +91,11 @@ To escape a color code from being rendered, use a ``\`` (backslash), then::
 Custom Colors
 -------------
 
-.. caution:: To use the custom colors: ``;=`` for RGB and ``;#`` for HEX, means that `your terminal supports true color <https://gist.github.com/XVilka/8346728#terminals--true-color>`_.
+Be aware, to use the custom colors: ``;=`` for RGB and ``;#`` for HEX, means that `your terminal supports true color <https://gist.github.com/XVilka/8346728#terminals--true-color>`_.
 
-Both of these codes won't show or work, unless the method ``true_color`` was given the value ``True`` (if you are importing the module) or by using the ``-t`` or ``--true-color`` flags in the terminal. See :ref:`module-content` and :ref:`options` for more information on these.
+Both of these codes won't show or work, unless the method ``true_color`` was given the value ``True`` (if you are importing the module) or by using the ``-t`` or ``--true-color`` flags in the terminal. See `the module content <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content` and `the terminal options <https://github.com/tubi-carrillo/colorparse/wiki/Terminal-Usage#options>` for more information on these.
 
-.. note:: It's important to note, that because background colors do not allow RGB values, the codes ``:=`` and ``:#`` don't exist.
+\* *It's important to note, that because background colors do not allow RGB values, the codes ``:=`` and ``:#`` don't exist.* *
 
 - For RGB, you need to give it **at most** the three values corresponding to red, green and blue, which go from 0 to 255 each one (values that are 0 can be ommited). All of the following examples work::
 
@@ -121,7 +121,7 @@ Both of these codes won't show or work, unless the method ``true_color`` was giv
 *******************
 List of Color Codes
 *******************
-.. hint:: To remember easily, the colors available are: ``red``, ``orange``, ``yellow``, ``green``, ``cyan``, ``blue``, ``purple`` and ``magenta``. They all have three variations for the first letter. If it's alone, then it's a normal color; if it's repeated two times, it means that it's a dark color; if it's uppercase, then it's a strong color.
+To remember easily, the colors available are: ``red``, ``orange``, ``yellow``, ``green``, ``cyan``, ``blue``, ``purple`` and ``magenta``. They all have three variations for the first letter. If it's alone, then it's a normal color; if it's repeated two times, it means that it's a dark color; if it's uppercase, then it's a strong color.
 
 .. table::
     :widths: 10 24 50
@@ -191,11 +191,9 @@ List of Color Codes
     +-------------+------------------------+----------------------------------------------------------------------------+
 
 
-.. attention:: Color names with ``*``, cannot be accessed directly through the class ``Color``. They can only be used as a color code in a string (see :ref:`color-class`).
+``NOTE``: Color names with ``*``, cannot be accessed directly through the class ``Color``. They can only be used as a color code in a string (see the `Color class info <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content#color-class>`).
 
-.. attention:: Color names with ``+``, are only available if `your terminal supports true color <https://gist.github.com/XVilka/8346728#terminals--true-color>`_, because their assigned values are transformed to RGB values, and not all terminals support that in `ANSI escape sequences <https://en.wikipedia.org/wiki/ANSI_escape_code>`_.
-
-.. _examples:
+``NOTE``: Color names with ``+``, are only available if `your terminal supports true color <https://gist.github.com/XVilka/8346728#terminals--true-color>`_, because their assigned values are transformed to RGB values, and not all terminals support that in `ANSI escape sequences <https://en.wikipedia.org/wiki/ANSI_escape_code>`_.
 
 ********
 Examples
