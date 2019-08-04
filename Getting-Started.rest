@@ -191,7 +191,7 @@ To remember easily, the colors available are: ``red``, ``orange``, ``yellow``, `
     +-------------+------------------------+----------------------------------------------------------------------------+
 
 
-``NOTE``: Color names with ``*``, cannot be accessed directly through the class ``Color``. They can only be used as a color code in a string (see the `Color class info <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content#color-class>`).
+``NOTE``: Color names with ``*``, cannot be accessed directly through the class ``Color``. They can only be used as a color code in a string (see the `Color class info <https://github.com/tubi-carrillo/colorparse/wiki/Module-Content#color-class>`_).
 
 ``NOTE``: Color names with ``+``, are only available if `your terminal supports true color <https://gist.github.com/XVilka/8346728#terminals--true-color>`_, because their assigned values are transformed to RGB values, and not all terminals support that in `ANSI escape sequences <https://en.wikipedia.org/wiki/ANSI_escape_code>`_.
 
