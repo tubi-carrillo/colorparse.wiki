@@ -10,4 +10,4 @@ For the time being, this package has been tested only for python 3.6 and 3.7 (if
 Table of Contents
 #################
 
-- `Getting Started <https://github.com/tubi-carrillo/colorparse/wiki>`_
+- `Getting Started <https://github.com/tubi-carrillo/colorparse/wiki/Getting-Started>`_
