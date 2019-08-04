@@ -1,0 +1,1 @@
+Please head to [colorparse.readthedocs.io](colorparse.readthedocs.io) for the complete documentation.
